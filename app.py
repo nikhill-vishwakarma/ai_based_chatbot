@@ -1,6 +1,6 @@
 import streamlit as st
 import uuid
-from langgraph_backend import chatbot
+from main import chatbot
 from langchain_core.messages import HumanMessage
 
 
